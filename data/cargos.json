@@ -1,0 +1,21 @@
+{
+  "packages" : {
+    "1" : {
+      "name" : "imac",
+      "currentLocation" : "turkey",
+      "route" : ["turkey", "greece", "albania"],
+      "isDone" : false
+    },
+    "2" : {
+      "name" : "television",
+      "currentLocation" : "italy",
+      "route" : ["italy", "austria", "slovakia", "poland", "lithuania"],
+      "isDone" : false
+    },
+    "3" : {
+      "name" : "action figure",
+      "currentLocation" : "finland",
+      "route" : ["finland", "russia", "japan"]
+    }
+  }
+}
